@@ -102,6 +102,8 @@
         <exclude name="FieldNamingConventions"/>
         <!-- Good idea, lets fix when possible -->
         <exclude name="BooleanGetMethodName"/>
+        <!-- Controversial (C89-style): declare all locals at block start without initializers -->
+        <exclude name="LocalVariableDeclarationShouldBeAtStartOfBlock"/>
     </rule>
     <rule ref="category/java/multithreading.xml">
         <exclude name="DoNotUseThreads"/>
