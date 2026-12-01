@@ -10,8 +10,8 @@ dependencies {
 
     testImplementation("org.junit.jupiter:junit-jupiter-api:6.1.3")
     testImplementation("commons-io:commons-io:2.22.0")
-    testImplementation("ch.qos.logback:logback-classic:1.6.6")
-    testImplementation("org.mockito:mockito-core:5.24.0")
+    testImplementation("ch.qos.logback:logback-classic:1.6.8")
+    testImplementation("org.mockito:mockito-core:5.25.0")
     testImplementation("org.hamcrest:hamcrest-all:1.3")
     testImplementation("nl.jqno.equalsverifier:equalsverifier:4.5.2")
 }

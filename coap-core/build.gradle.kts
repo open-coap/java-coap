@@ -1,7 +1,7 @@
 plugins {
     id("java-library")
     id("java-test-fixtures")
-    id("me.champeau.jmh") version "0.7.3"
+    id("me.champeau.jmh") version "0.7.4"
 }
 
 description = "coap-core"
@@ -11,10 +11,10 @@ dependencies {
 
     testFixturesApi("org.junit.jupiter:junit-jupiter-api:6.1.3")
     testFixturesApi("org.assertj:assertj-core:3.27.7")
-    testFixturesApi("org.awaitility:awaitility:4.3.0")
+    testFixturesApi("org.awaitility:awaitility:4.4.0")
 
-    testImplementation("ch.qos.logback:logback-classic:1.6.6")
-    testImplementation("org.mockito:mockito-core:5.24.0")
+    testImplementation("ch.qos.logback:logback-classic:1.6.8")
+    testImplementation("org.mockito:mockito-core:5.25.0")
     testImplementation("nl.jqno.equalsverifier:equalsverifier:4.5.2")
     testImplementation("io.github.artsok:rerunner-jupiter:2.1.6")
 
