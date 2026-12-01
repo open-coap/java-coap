@@ -45,7 +45,6 @@ public class SignalingOptions {
         return signalingOptions;
     }
 
-    @SuppressWarnings({"PMD.NPathComplexity"})
     SignalingOptions parse(int type, Opaque data, Code code) {
         if (code == Code.C701_CSM && type == MAX_MESSAGE_SIZE) {
             setMaxMessageSize(data.toLong());
