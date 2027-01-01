@@ -11,9 +11,9 @@ dependencies {
 
     testFixturesApi("org.junit.jupiter:junit-jupiter-api:6.1.3")
     testFixturesApi("org.assertj:assertj-core:3.27.7")
-    testFixturesApi("org.awaitility:awaitility:4.4.0")
+    testFixturesApi("org.awaitility:awaitility:4.4.1")
 
-    testImplementation("ch.qos.logback:logback-classic:1.6.8")
+    testImplementation("ch.qos.logback:logback-classic:1.6.10")
     testImplementation("org.mockito:mockito-core:5.25.0")
     testImplementation("nl.jqno.equalsverifier:equalsverifier:4.5.2")
     testImplementation("io.github.artsok:rerunner-jupiter:2.1.6")

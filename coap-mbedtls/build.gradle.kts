@@ -6,17 +6,17 @@ description = "coap-mbedtls"
 
 dependencies {
     api(project(":coap-core"))
-    api("io.github.open-coap:kotlin-mbedtls:1.36.2")
-    api("io.github.open-coap:kotlin-mbedtls-netty:1.36.2")
-    api("io.netty:netty-handler:4.2.21.Final")
+    api("io.github.open-coap:kotlin-mbedtls:1.38.0")
+    api("io.github.open-coap:kotlin-mbedtls-netty:1.38.0")
+    api("io.netty:netty-handler:4.2.22.Final")
 
     testImplementation(project(":coap-netty"))
 
     testImplementation(testFixtures(project(":coap-core")))
     testImplementation("org.junit.jupiter:junit-jupiter-api:6.1.3")
     testImplementation("io.netty:netty-transport-native-epoll:4.2.15.Final:linux-x86_64")
-    testImplementation("ch.qos.logback:logback-classic:1.6.8")
-    testImplementation("org.awaitility:awaitility:4.4.0")
+    testImplementation("ch.qos.logback:logback-classic:1.6.10")
+    testImplementation("org.awaitility:awaitility:4.4.1")
 }
 
 
